@@ -1,4 +1,4 @@
-INDEX
+
 - Description of the project
 - Components
 - Schematic of electrical connections
